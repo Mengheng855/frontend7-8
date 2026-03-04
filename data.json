@@ -1,0 +1,77 @@
+{
+  "clothes": [
+    {
+      "id": "1",
+      "name": "T-Shirt",
+      "size": "M",
+      "price": 15.99,
+      "color": "Black",
+      "image": "https://i.pinimg.com/736x/a4/2e/de/a42ede7267e51df780d7d8b3f4897fb3.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Jeans",
+      "size": "L",
+      "price": 29.99,
+      "color": "Blue",
+      "image": "https://i.pinimg.com/736x/d7/86/6e/d7866e4a58289b33609f7a2119923729.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Hoodie",
+      "size": "XL",
+      "price": 35.5,
+      "color": "Gray",
+      "image": "https://i.pinimg.com/736x/2e/29/d0/2e29d07ca52b4d9ce2c90277433a5d20.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Jacket",
+      "size": "M",
+      "price": 49.99,
+      "color": "Brown",
+      "image": "https://i.pinimg.com/736x/00/fb/ef/00fbef56bf321dc069785693203d9ad8.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Shorts",
+      "size": "S",
+      "price": 19.99,
+      "color": "Green",
+      "image": "https://i.pinimg.com/1200x/1b/bf/a7/1bbfa735993041b7c558a17388c6e563.jpg"
+    },
+    {
+      "id": "e818",
+      "name": "Kim Middleton",
+      "price": 637,
+      "size": "M",
+      "color": "white",
+      "image": "https://i.pinimg.com/1200x/51/6a/57/516a57c57e18119201ba57a12d4a6c89.jpg"
+    },
+    {
+      "id": "a7ec",
+      "name": "Indira Garrison",
+      "price": 785,
+      "size": "L",
+      "color": "black",
+      "image": "https://i.pinimg.com/1200x/51/6a/57/516a57c57e18119201ba57a12d4a6c89.jpg"
+    },
+    {
+      "id": "bbea",
+      "name": "Dominic Mason",
+      "price": 411,
+      "size": "L",
+      "color": "white",
+      "image": "https://i.pinimg.com/1200x/75/79/01/75790173fc78a82c596bb39580c06348.jpg"
+    },
+    {
+      "id": "c86e",
+      "name": "Nicholas Pitts",
+      "price": 653,
+      "size": "L",
+      "color": "Black",
+      "image": "https://i.pinimg.com/736x/d7/86/6e/d7866e4a58289b33609f7a2119923729.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
